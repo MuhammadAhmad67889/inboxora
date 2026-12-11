@@ -67,6 +67,9 @@ export default function LoginPage() {
         </button>
       </form>
       <p className="mt-6 text-sm text-[var(--color-muted)]">
+        Just looking? Try the demo: demo@example.com / demo-password-123
+      </p>
+      <p className="mt-2 text-sm text-[var(--color-muted)]">
         <Link className="underline" href="/forgot-password">
           Forgot your password?
         </Link>{" "}
